@@ -82,12 +82,11 @@ dist\VatoAIAgent\VatoAIAgent.exe
 
 ## Project Structure
 
-Vato-AI-Agent/
-├── core/ AI, model, file, security, and terminal infrastructure
-├── ui/ Desktop interface and controls
-├── utils/ Shared utility components
-├── assets/ Icons and notification resources
-└── main.py Application entry point
+core/   AI, model, file, security, and terminal infrastructure<br>
+ui/     Desktop interface and controls<br>
+utils/  Shared utility components<br>
+assets/ Icons and notification resources<br>
+main.py Application entry point
 
 ## Security
 
