@@ -6,10 +6,6 @@ An open-source, desktop-focused AI coding agent developed with Python and Custom
   <img src="https://fstpic.com/uploads/mqobuv6m-swszj3.png" alt="Vato AI Agent" width="900">
 </p>
 
-<p align="center">
-  <img src="https://fstpic.com/uploads/mq87gcyi-ww907c.jpg" alt="Vato AI Agent" width="900">
-</p>
-
 ## Overview
 
 Vato AI Agent is a development environment that provides file editing, terminal commands, code completion, error analysis, LSP integration, and AI-powered multi-step task execution.
