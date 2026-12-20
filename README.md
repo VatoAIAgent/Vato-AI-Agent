@@ -14,6 +14,10 @@ An open-source, desktop-focused AI coding agent developed with Python and Custom
 
 Vato AI Agent is a development environment that provides file editing, terminal commands, code completion, error analysis, LSP integration, and AI-powered multi-step task execution.
 
+## Free AI Access
+
+I provide free access to DeepSeek models whenever possible, covering the costs within my available resources. My goal is to make AI-powered software development accessible to everyone.
+
 ## Features
 
 - VS Code-like editor and project explorer
