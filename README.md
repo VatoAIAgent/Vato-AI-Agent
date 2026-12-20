@@ -37,11 +37,11 @@ Vato AI Agent is a development environment that provides file editing, terminal 
 
 ## Installation
 
-git clone https://github.com/VatoAIAgent/Vato-AI-Agent.git
-cd Vato-AI-Agent
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
+git clone https://github.com/VatoAIAgent/Vato-AI-Agent.git <br>
+cd Vato-AI-Agent <br>
+python -m venv .venv <br>
+.venv\Scripts\activate <br>
+pip install -r requirements.txt <br>
 python main.py
 
 ## Model Configuration
