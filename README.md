@@ -81,7 +81,3 @@ ui/     Desktop interface and controls<br>
 utils/  Shared utility components<br>
 assets/ Icons and notification resources<br>
 main.py Application entry point
-
-## Security
-
-Vato AI Agent uses validation layers for file write operations and terminal commands. An approval mechanism can be configured for potentially disruptive terminal operations.
