@@ -34,17 +34,17 @@ I provide free access to DeepSeek models whenever possible, covering the costs w
 
 ## Architecture
 
-Vato AI Agent uses a multi-layered agent architecture designed to handle complex coding tasks through planning, execution, and verification.
+Vato AI Agent uses a multi-layered architecture for planning, executing, and verifying complex coding tasks.
 
-Key architectural components include:
-
-- **Task Orchestration:** Manages task planning, execution phases, and completion states through a deterministic state machine.
-- **Context Engineering:** Builds relevant project context using AST indexing, semantic search, caching, and session memory.
-- **Tool Execution:** Provides controlled file operations, terminal execution, code analysis, and test execution.
-- **Verification System:** Tracks file changes and requires verification before accepting task completion.
+- **Task Orchestration:** Plans tasks, tracks TODOs, controls execution phases, and enforces deterministic completion rules.
+- **Context Engineering:** Builds relevant project context using AST indexing, semantic search, caching, chat history, and persistent memory.
+- **AI Provider Layer:** Supports local and remote models, including Ollama, DeepSeek, OpenAI, Anthropic, Google, Kimi, xAI, OpenRouter, and Azure.
+- **Tool Execution:** Performs file operations, search-and-replace edits, terminal commands, code analysis, workspace search, and test execution.
+- **Verification System:** Tracks modified files and requires verification before accepting task completion.
 - **Automatic Continuation:** Continues incomplete tasks through additional AI execution cycles.
-- **Security Layer:** Enforces workspace boundaries, validates operations, and applies terminal and file safety checks.
-- **Memory Management:** Maintains session, turn, symbol, artifact, and workspace state.
+- **Security Layer:** Enforces workspace boundaries, file limits, terminal restrictions, input sanitization, and operation validation.
+- **Memory and State Management:** Maintains session history, turn memory, agent discoveries, snapshots, artifacts, and workspace state.
+- **Desktop Interface:** Provides a CustomTkinter-based editor, project explorer, terminal, chat panel, problems panel, and code-completion tools.
 
 ## Requirements
 
