@@ -1,0 +1,29 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "pythonVersion": "3.14",
+  "include": [
+    "main.py",
+    "core",
+    "ui",
+    "utils",
+    "tests"
+  ],
+  "exclude": [
+    "**/node_modules",
+    "**/__pycache__",
+    "**/.*",
+    ".venv",
+    "export",
+    "build",
+    "dist",
+    "logs",
+    "data",
+    "session_snapshots",
+    "sessions",
+  ],
+  "extraPaths": [
+    "."
+  ],
+  "reportMissingTypeStubs": "none"
+}
