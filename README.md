@@ -38,9 +38,12 @@ Vato AI Agent uses a multi-layered architecture for planning, executing, and ver
 - **Tool Execution:** Performs file operations, search-and-replace edits, terminal commands, code analysis, workspace search, and test execution.
 - **Verification System:** Tracks modified files and requires verification before accepting task completion.
 - **Automatic Continuation:** Continues incomplete tasks through additional AI execution cycles.
+- **Adaptive Orchestration & Recovery:** Adjusts guidance based on progress and failure patterns, detects repeated actions, and helps recover stalled tasks.
 - **Security Layer:** Enforces workspace boundaries, file limits, terminal restrictions, input sanitization, and operation validation.
 - **Memory and State Management:** Maintains session history, turn memory, agent discoveries, snapshots, artifacts, and workspace state.
-- **Desktop Interface:** Provides a CustomTkinter-based editor, project explorer, terminal, chat panel, problems panel, and code-completion tools.
+- **Streaming & Concurrency:** Displays AI responses as they arrive and executes independent tool operations in a controlled parallel manner.
+- **Persistence & Observability:** Stores sessions and snapshots, and records audit logs and execution state.
+- **Desktop Interface:** Provides a CustomTkinter-based editor, project explorer, terminal, chat panel, and problems panel.
 
 ## Requirements
 
