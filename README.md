@@ -12,9 +12,9 @@ Created and maintained by Vato.
 
 
 <p align="center">
-  <img src="[https://example.com/vato-banner.png](https://fstpic.com/uploads/mqobuv6m-swszj3.png)" alt="Vato AI Agent" width="900">
+  <img src="https://fstpic.com/uploads/mqobuv6m-swszj3.png" alt="Vato AI Agent" width="900">
 </p>
 
 <p align="center">
-  <img src="https://[example.com/vato-banner.png](https://fstpic.com/uploads/mq87gcyi-ww907c.jpg)" alt="Vato AI Agent" width="900">
+  <img src="https://fstpic.com/uploads/mq87gcyi-ww907c.jpg" alt="Vato AI Agent" width="900">
 </p>
