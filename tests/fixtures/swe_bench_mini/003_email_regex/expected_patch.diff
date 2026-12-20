@@ -1,0 +1,8 @@
+--- buggy.py
++++ buggy.py
+@@ -9,4 +9,4 @@
+     Bug: only matches .com TLDs and lowercase letters before @.
+     """
+-    match = re.search(r"[a-z]+@[a-z]+\.com", text)
++    match = re.search(r"[a-zA-Z0-9._]+@[a-zA-Z0-9._]+\.(com|net|org)", text)
+     return match.group(0) if match else None

@@ -1,0 +1,9 @@
+--- buggy.py
++++ buggy.py
+@@ -6,4 +6,4 @@
+     """Return a greeting string.
+ 
+     Bug: raises TypeError when name is not a str.
+     """
+-    return "Hello " + name
++    return "Hello " + str(name)
