@@ -32,6 +32,20 @@ I provide free access to DeepSeek models whenever possible, covering the costs w
 - Configurable AI autonomy and terminal approval system
 - PyInstaller support for Windows
 
+## Architecture
+
+Vato AI Agent uses a multi-layered agent architecture designed to handle complex coding tasks through planning, execution, and verification.
+
+Key architectural components include:
+
+- **Task Orchestration:** Manages task planning, execution phases, and completion states through a deterministic state machine.
+- **Context Engineering:** Builds relevant project context using AST indexing, semantic search, caching, and session memory.
+- **Tool Execution:** Provides controlled file operations, terminal execution, code analysis, and test execution.
+- **Verification System:** Tracks file changes and requires verification before accepting task completion.
+- **Automatic Continuation:** Continues incomplete tasks through additional AI execution cycles.
+- **Security Layer:** Enforces workspace boundaries, validates operations, and applies terminal and file safety checks.
+- **Memory Management:** Maintains session, turn, symbol, artifact, and workspace state.
+
 ## Requirements
 
 - Windows 10/11
