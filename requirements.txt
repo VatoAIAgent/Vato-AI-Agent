@@ -1,0 +1,31 @@
+# Core UI
+customtkinter>=5.2.0
+darkdetect>=0.8.0
+
+# System & Performance
+psutil>=7.2.2
+watchdog>=6.0.0
+
+# AI & HTTP
+ollama>=0.6.1
+requests>=2.33.1
+aiohttp>=3.13.4
+websockets>=16.0
+
+# Data & Parsing
+pydantic>=2.12.5
+beautifulsoup4>=4.14.3
+tzdata>=2025.2
+
+# Multimedia
+pillow>=12.1.1
+
+# Syntax Highlighting
+Pygments>=2.20.0
+
+# Development Tools (optional)
+ruff>=0.15.8
+pyright>=1.1.408
+
+# Exe Build
+pyinstaller>=6.11.0
