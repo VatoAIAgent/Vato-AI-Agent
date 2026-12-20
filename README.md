@@ -58,24 +58,6 @@ python -m venv .venv <br>
 pip install -r requirements.txt <br>
 python main.py
 
-## Model Configuration
-
-Launch the application and select your model provider from **Settings > AI**.
-
-Supported integrations:
-
-- Ollama: Local models
-- DeepSeek
-- OpenAI
-- Anthropic
-- Google
-- Kimi
-- xAI
-- OpenRouter
-- Azure
-
-API keys are stored in the application settings. The application can also use the `vato.tr` API endpoint for automatic model configuration.
-
 ## Building a Windows Executable
 
 build.bat
