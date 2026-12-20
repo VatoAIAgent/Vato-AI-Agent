@@ -1,9 +1,0 @@
---- buggy.py
-+++ buggy.py
-@@ -7,4 +7,4 @@
-     """Return the timeout value from config.
- 
-     Bug: raises KeyError when 'timeout' key is missing.
-     """
--    return config["timeout"]
-+    return config.get("timeout", 10)

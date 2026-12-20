@@ -1,9 +1,0 @@
---- buggy.py
-+++ buggy.py
-@@ -6,4 +6,4 @@
-     """Return the number of pages needed to display all items.
- 
-     Bug: exact multiples drop the last page.
-     """
--    return total_items // items_per_page
-+    return (total_items + items_per_page - 1) // items_per_page
