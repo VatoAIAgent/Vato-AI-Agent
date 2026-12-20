@@ -66,16 +66,6 @@ Supported integrations:
 
 API keys are stored in the application settings. The application can also use the `vato.tr` API endpoint for automatic model configuration.
 
-## Ollama
-
-By default, Ollama is expected to be available at:
-
-localhost:11434
-
-After installing a model in Ollama, you can select it from the application settings:
-
-ollama pull qwen3.5:2b
-
 ## Building a Windows Executable
 
 build.bat
