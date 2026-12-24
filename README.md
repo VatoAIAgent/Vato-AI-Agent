@@ -3,7 +3,7 @@
 An open-source, desktop-focused AI coding agent developed with Python and CustomTkinter.
 
 <p align="center">
-  <img src="https://fstpic.com/uploads/mqobuv6m-swszj3.png" alt="Vato AI Agent" width="900">
+  <img src="assets/ss.png" alt="Vato AI Agent" width="900">
 </p>
 
 ## Overview
